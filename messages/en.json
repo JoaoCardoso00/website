@@ -1,4 +1,8 @@
 {
   "$schema": "https://inlang.com/schema/inlang-message-format",
-  "role": "Software Engineer"
+  "role": "Software Engineer",
+  "bio": "Founder and entrepreneur based in Brazil. My purpose is to build software that makes an impact in people's lives. Currently working as a technical leader at",
+  "tucupyLink": "https://www.tucupy.com/en",
+  "writing": "Writing",
+  "siteDescription": "Software Engineer, founder and entrepreneur. Building software that makes an impact in people's lives."
 }
