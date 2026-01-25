@@ -14,24 +14,12 @@ export interface Post {
 }
 
 // Import all post variants
-import * as buildingAToastComponentEn from "./building-a-toast-component.en";
-import * as buildingAToastComponentPtBR from "./building-a-toast-component.pt-BR";
 
 type LocalizedPosts = Record<Locale, Record<string, Post>>;
 
 const posts: LocalizedPosts = {
-	en: {
-		"building-a-toast-component": {
-			meta: buildingAToastComponentEn.meta,
-			Component: buildingAToastComponentEn.default,
-		},
-	},
-	"pt-BR": {
-		"building-a-toast-component": {
-			meta: buildingAToastComponentPtBR.meta,
-			Component: buildingAToastComponentPtBR.default,
-		},
-	},
+	en: {},
+	"pt-BR": {},
 };
 
 export function getPost(slug: string, locale?: Locale): Post | undefined {

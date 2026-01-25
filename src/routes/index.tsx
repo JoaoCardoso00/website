@@ -46,7 +46,6 @@ function App() {
 			</p>
 
 			<div className="mt-12">
-				<h2 className="mb-5 block font-medium sm:mb-4">{m.writing()}</h2>
 				<Articles />
 			</div>
 		</main>
